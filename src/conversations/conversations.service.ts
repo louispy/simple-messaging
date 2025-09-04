@@ -126,8 +126,8 @@ export class ConversationsService {
                   content: query,
                 },
               },
-              { term: { conversationId: payload.conversationId } },
             ],
+            filter: [{ term: { conversationId: payload.conversationId } }],
           },
         },
         sort: {
